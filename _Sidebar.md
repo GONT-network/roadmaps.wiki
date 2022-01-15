@@ -1,2 +1,2 @@
-**Основы ALTGAS**
-- [Начало](https://github.com/Altgas-io/wiki/wiki/)
+**GONT и ALTGAS**
+- [Фазы и эпохи](https://github.com/GONT-network/roadmaps/wiki/PHASES_AND_EPOCHS)
